@@ -1,0 +1,2400 @@
+{
+  "improved": [
+    {
+      "base": {
+        "query_id": "ORD14-Q6",
+        "text": "购买单上的进度怎么查看？",
+        "faq_id": "ORD14",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7559295892715454,
+        "latency_ms": 30.040399986319244,
+        "top_k": [
+          {
+            "faq_id": "ORD06",
+            "score": 0.7559295892715454
+          },
+          {
+            "faq_id": "ORD14",
+            "score": 0.7533804774284363
+          },
+          {
+            "faq_id": "PRD11",
+            "score": 0.7165898084640503
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "ORD14-Q6",
+        "text": "购买单上的进度怎么查看？",
+        "faq_id": "ORD14",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.632465660572052,
+        "latency_ms": 50.708600028883666,
+        "top_k": [
+          {
+            "faq_id": "ORD14",
+            "score": 0.632465660572052
+          },
+          {
+            "faq_id": "AFS04",
+            "score": 0.5483402013778687
+          },
+          {
+            "faq_id": "ORD06",
+            "score": 0.5433255434036255
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG01-Q7",
+        "text": "怎么查看配送的最新一条消息？",
+        "faq_id": "LOG01",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.648743212223053,
+        "latency_ms": 34.68320000683889,
+        "top_k": [
+          {
+            "faq_id": "LOG13",
+            "score": 0.648743212223053
+          },
+          {
+            "faq_id": "ORD14",
+            "score": 0.6396885514259338
+          },
+          {
+            "faq_id": "LOG01",
+            "score": 0.6286087036132812
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG01-Q7",
+        "text": "怎么查看配送的最新一条消息？",
+        "faq_id": "LOG01",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.47888702154159546,
+        "latency_ms": 32.014100055675954,
+        "top_k": [
+          {
+            "faq_id": "LOG01",
+            "score": 0.47888702154159546
+          },
+          {
+            "faq_id": "LOG13",
+            "score": 0.4382372498512268
+          },
+          {
+            "faq_id": "ORD14",
+            "score": 0.4358139932155609
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG06-Q6",
+        "text": "货在派送时能联系司机吗？",
+        "faq_id": "LOG06",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6799519062042236,
+        "latency_ms": 27.339300024323165,
+        "top_k": [
+          {
+            "faq_id": "LOG13",
+            "score": 0.6799519062042236
+          },
+          {
+            "faq_id": "LOG06",
+            "score": 0.652502179145813
+          },
+          {
+            "faq_id": "LOG14",
+            "score": 0.6277263164520264
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG06-Q6",
+        "text": "货在派送时能联系司机吗？",
+        "faq_id": "LOG06",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6314574480056763,
+        "latency_ms": 36.83250001631677,
+        "top_k": [
+          {
+            "faq_id": "LOG06",
+            "score": 0.6314574480056763
+          },
+          {
+            "faq_id": "AFS11",
+            "score": 0.4758162498474121
+          },
+          {
+            "faq_id": "LOG14",
+            "score": 0.46137991547584534
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG06-Q7",
+        "text": "我需要给当前送件小哥打电话？",
+        "faq_id": "LOG06",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.5852124691009521,
+        "latency_ms": 33.133899967651814,
+        "top_k": [
+          {
+            "faq_id": "RET14",
+            "score": 0.5852124691009521
+          },
+          {
+            "faq_id": "LOG13",
+            "score": 0.5778446793556213
+          },
+          {
+            "faq_id": "LOG06",
+            "score": 0.5721499919891357
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG06-Q7",
+        "text": "我需要给当前送件小哥打电话？",
+        "faq_id": "LOG06",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5032474398612976,
+        "latency_ms": 34.50410004006699,
+        "top_k": [
+          {
+            "faq_id": "LOG06",
+            "score": 0.5032474398612976
+          },
+          {
+            "faq_id": "AFS11",
+            "score": 0.4198685884475708
+          },
+          {
+            "faq_id": "ORD07",
+            "score": 0.34809932112693787
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG07-Q7",
+        "text": "承运商把商品退给寄件人要怎么弄？",
+        "faq_id": "LOG07",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7803099155426025,
+        "latency_ms": 35.45799996936694,
+        "top_k": [
+          {
+            "faq_id": "RET14",
+            "score": 0.7803099155426025
+          },
+          {
+            "faq_id": "LOG07",
+            "score": 0.7756454944610596
+          },
+          {
+            "faq_id": "RET04",
+            "score": 0.6945782899856567
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG07-Q7",
+        "text": "承运商把商品退给寄件人要怎么弄？",
+        "faq_id": "LOG07",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6436586976051331,
+        "latency_ms": 33.92419998999685,
+        "top_k": [
+          {
+            "faq_id": "LOG07",
+            "score": 0.6436586976051331
+          },
+          {
+            "faq_id": "RET14",
+            "score": 0.6009429693222046
+          },
+          {
+            "faq_id": "RET04",
+            "score": 0.47122928500175476
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG09-Q2",
+        "text": "这次寄到我家收多少配送费在哪写？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 5,
+        "top_score": 0.6213728189468384,
+        "latency_ms": 29.034200008027256,
+        "top_k": [
+          {
+            "faq_id": "LOG13",
+            "score": 0.6213728189468384
+          },
+          {
+            "faq_id": "RET14",
+            "score": 0.5700262188911438
+          },
+          {
+            "faq_id": "LOG04",
+            "score": 0.568636953830719
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "LOG09-Q2",
+        "text": "这次寄到我家收多少配送费在哪写？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.47621357440948486,
+        "latency_ms": 40.77060002600774,
+        "top_k": [
+          {
+            "faq_id": "LOG09",
+            "score": 0.47621357440948486
+          },
+          {
+            "faq_id": "LOG10",
+            "score": 0.43195778131484985
+          },
+          {
+            "faq_id": "RET07",
+            "score": 0.38252246379852295
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG09-Q4",
+        "text": "商品标价之外快递费如何查？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.723651647567749,
+        "latency_ms": 37.751899973955005,
+        "top_k": [
+          {
+            "faq_id": "LOG01",
+            "score": 0.723651647567749
+          },
+          {
+            "faq_id": "AFS09",
+            "score": 0.7032737135887146
+          },
+          {
+            "faq_id": "LOG09",
+            "score": 0.6568090915679932
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "LOG09-Q4",
+        "text": "商品标价之外快递费如何查？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5684186816215515,
+        "latency_ms": 34.91560003021732,
+        "top_k": [
+          {
+            "faq_id": "LOG09",
+            "score": 0.5684186816215515
+          },
+          {
+            "faq_id": "LOG01",
+            "score": 0.46271443367004395
+          },
+          {
+            "faq_id": "RET07",
+            "score": 0.45259803533554077
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG09-Q6",
+        "text": "结算时如何单独看到运送支出？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6674771904945374,
+        "latency_ms": 27.15169999282807,
+        "top_k": [
+          {
+            "faq_id": "LOG17",
+            "score": 0.6674771904945374
+          },
+          {
+            "faq_id": "LOG09",
+            "score": 0.639347493648529
+          },
+          {
+            "faq_id": "RET07",
+            "score": 0.5955220460891724
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "LOG09-Q6",
+        "text": "结算时如何单独看到运送支出？",
+        "faq_id": "LOG09",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5144710540771484,
+        "latency_ms": 26.910000015050173,
+        "top_k": [
+          {
+            "faq_id": "LOG09",
+            "score": 0.5144710540771484
+          },
+          {
+            "faq_id": "PAY04",
+            "score": 0.4277781844139099
+          },
+          {
+            "faq_id": "PAY15",
+            "score": 0.4145141839981079
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG10-Q7",
+        "text": "哪些条件满足后邮费可以变零？",
+        "faq_id": "LOG10",
+        "domain": null,
+        "rank": 42,
+        "top_score": 0.5550121068954468,
+        "latency_ms": 34.57750001689419,
+        "top_k": [
+          {
+            "faq_id": "LOG03",
+            "score": 0.5550121068954468
+          },
+          {
+            "faq_id": "ORD13",
+            "score": 0.5507914423942566
+          },
+          {
+            "faq_id": "RET16",
+            "score": 0.5150437951087952
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG10-Q7",
+        "text": "哪些条件满足后邮费可以变零？",
+        "faq_id": "LOG10",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.37182989716529846,
+        "latency_ms": 35.024300043005496,
+        "top_k": [
+          {
+            "faq_id": "LOG10",
+            "score": 0.37182989716529846
+          },
+          {
+            "faq_id": "PAY05",
+            "score": 0.3004363179206848
+          },
+          {
+            "faq_id": "RET06",
+            "score": 0.28538984060287476
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG12-Q6",
+        "text": "线下提货怎么找系统给的凭证？",
+        "faq_id": "LOG12",
+        "domain": null,
+        "rank": 9,
+        "top_score": 0.64155113697052,
+        "latency_ms": 37.3672999558039,
+        "top_k": [
+          {
+            "faq_id": "PRD02",
+            "score": 0.64155113697052
+          },
+          {
+            "faq_id": "AFS09",
+            "score": 0.6165281534194946
+          },
+          {
+            "faq_id": "AFS10",
+            "score": 0.6078342199325562
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG12-Q6",
+        "text": "线下提货怎么找系统给的凭证？",
+        "faq_id": "LOG12",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.48520195484161377,
+        "latency_ms": 32.37500000977889,
+        "top_k": [
+          {
+            "faq_id": "LOG12",
+            "score": 0.48520195484161377
+          },
+          {
+            "faq_id": "AFS10",
+            "score": 0.4757305383682251
+          },
+          {
+            "faq_id": "LOG11",
+            "score": 0.41456276178359985
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG17-Q4",
+        "text": "好几条物流我怎样抄到每条快递号？",
+        "faq_id": "LOG17",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.646674394607544,
+        "latency_ms": 39.203799969982356,
+        "top_k": [
+          {
+            "faq_id": "LOG01",
+            "score": 0.646674394607544
+          },
+          {
+            "faq_id": "AFS09",
+            "score": 0.6273618340492249
+          },
+          {
+            "faq_id": "LOG17",
+            "score": 0.6211071014404297
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "LOG17-Q4",
+        "text": "好几条物流我怎样抄到每条快递号？",
+        "faq_id": "LOG17",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5635018348693848,
+        "latency_ms": 45.59350002091378,
+        "top_k": [
+          {
+            "faq_id": "LOG17",
+            "score": 0.5635018348693848
+          },
+          {
+            "faq_id": "LOG01",
+            "score": 0.5088191628456116
+          },
+          {
+            "faq_id": "RET04",
+            "score": 0.48459047079086304
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "RET04-Q6",
+        "text": "退货的快递凭证怎么录进去？",
+        "faq_id": "RET04",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7256079316139221,
+        "latency_ms": 84.2049999628216,
+        "top_k": [
+          {
+            "faq_id": "LOG07",
+            "score": 0.7256079316139221
+          },
+          {
+            "faq_id": "RET04",
+            "score": 0.7115676403045654
+          },
+          {
+            "faq_id": "RET03",
+            "score": 0.653748631477356
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "RET04-Q6",
+        "text": "退货的快递凭证怎么录进去？",
+        "faq_id": "RET04",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5549829006195068,
+        "latency_ms": 36.607999994885176,
+        "top_k": [
+          {
+            "faq_id": "RET04",
+            "score": 0.5549829006195068
+          },
+          {
+            "faq_id": "RET03",
+            "score": 0.46361762285232544
+          },
+          {
+            "faq_id": "LOG07",
+            "score": 0.46016693115234375
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "RET05-Q7",
+        "text": "想让快递来取退货的包裹怎么预约？",
+        "faq_id": "RET05",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6852315664291382,
+        "latency_ms": 33.696900005452335,
+        "top_k": [
+          {
+            "faq_id": "LOG07",
+            "score": 0.6852315664291382
+          },
+          {
+            "faq_id": "RET05",
+            "score": 0.6703595519065857
+          },
+          {
+            "faq_id": "RET09",
+            "score": 0.6676807403564453
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "RET05-Q7",
+        "text": "想让快递来取退货的包裹怎么预约？",
+        "faq_id": "RET05",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5891185998916626,
+        "latency_ms": 39.17170001659542,
+        "top_k": [
+          {
+            "faq_id": "RET05",
+            "score": 0.5891185998916626
+          },
+          {
+            "faq_id": "RET14",
+            "score": 0.4199126958847046
+          },
+          {
+            "faq_id": "ORD15",
+            "score": 0.40925920009613037
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "RET07-Q7",
+        "text": "怎么核对售后单的物流费用保障？",
+        "faq_id": "RET07",
+        "domain": null,
+        "rank": 5,
+        "top_score": 0.6894071102142334,
+        "latency_ms": 31.290999962948263,
+        "top_k": [
+          {
+            "faq_id": "AFS09",
+            "score": 0.6894071102142334
+          },
+          {
+            "faq_id": "AFS10",
+            "score": 0.6408189535140991
+          },
+          {
+            "faq_id": "AFS13",
+            "score": 0.6368765830993652
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "RET07-Q7",
+        "text": "怎么核对售后单的物流费用保障？",
+        "faq_id": "RET07",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5577878952026367,
+        "latency_ms": 29.15479999501258,
+        "top_k": [
+          {
+            "faq_id": "RET07",
+            "score": 0.5577878952026367
+          },
+          {
+            "faq_id": "RET06",
+            "score": 0.41057729721069336
+          },
+          {
+            "faq_id": "AFS05",
+            "score": 0.4099733233451843
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "RET10-Q6",
+        "text": "用过混合支付想核对退款渠道？",
+        "faq_id": "RET10",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.6346291303634644,
+        "latency_ms": 35.732499964069575,
+        "top_k": [
+          {
+            "faq_id": "RET02",
+            "score": 0.6346291303634644
+          },
+          {
+            "faq_id": "PAY05",
+            "score": 0.6341688632965088
+          },
+          {
+            "faq_id": "RET10",
+            "score": 0.6245693564414978
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "RET10-Q6",
+        "text": "用过混合支付想核对退款渠道？",
+        "faq_id": "RET10",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.4477606415748596,
+        "latency_ms": 33.6999999708496,
+        "top_k": [
+          {
+            "faq_id": "RET10",
+            "score": 0.4477606415748596
+          },
+          {
+            "faq_id": "RET13",
+            "score": 0.42849284410476685
+          },
+          {
+            "faq_id": "RET02",
+            "score": 0.41974973678588867
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PAY02-Q6",
+        "text": "订单点结算提示处理失败如何解决？",
+        "faq_id": "PAY02",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7136043310165405,
+        "latency_ms": 33.13880000496283,
+        "top_k": [
+          {
+            "faq_id": "PAY03",
+            "score": 0.7136043310165405
+          },
+          {
+            "faq_id": "PAY02",
+            "score": 0.6932833194732666
+          },
+          {
+            "faq_id": "ORD01",
+            "score": 0.6401396989822388
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PAY02-Q6",
+        "text": "订单点结算提示处理失败如何解决？",
+        "faq_id": "PAY02",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5945150852203369,
+        "latency_ms": 29.91799998562783,
+        "top_k": [
+          {
+            "faq_id": "PAY02",
+            "score": 0.5945150852203369
+          },
+          {
+            "faq_id": "PAY03",
+            "score": 0.4926261901855469
+          },
+          {
+            "faq_id": "AFS12",
+            "score": 0.447490930557251
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PAY10-Q6",
+        "text": "从订单页怎样让商城给我开票？",
+        "faq_id": "PAY10",
+        "domain": null,
+        "rank": 5,
+        "top_score": 0.6208942532539368,
+        "latency_ms": 30.628500040620565,
+        "top_k": [
+          {
+            "faq_id": "PAY13",
+            "score": 0.6208942532539368
+          },
+          {
+            "faq_id": "ORD07",
+            "score": 0.6068924069404602
+          },
+          {
+            "faq_id": "ORD16",
+            "score": 0.5974674224853516
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PAY10-Q6",
+        "text": "从订单页怎样让商城给我开票？",
+        "faq_id": "PAY10",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6177151203155518,
+        "latency_ms": 38.8078999822028,
+        "top_k": [
+          {
+            "faq_id": "PAY10",
+            "score": 0.6177151203155518
+          },
+          {
+            "faq_id": "PAY12",
+            "score": 0.5805940628051758
+          },
+          {
+            "faq_id": "PAY13",
+            "score": 0.4818230867385864
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD04-Q7",
+        "text": "装箱时附带的组件在页面哪里？",
+        "faq_id": "PRD04",
+        "domain": null,
+        "rank": 8,
+        "top_score": 0.48523521423339844,
+        "latency_ms": 32.127800048328936,
+        "top_k": [
+          {
+            "faq_id": "PRD01",
+            "score": 0.48523521423339844
+          },
+          {
+            "faq_id": "LOG08",
+            "score": 0.4806864857673645
+          },
+          {
+            "faq_id": "PRD05",
+            "score": 0.47982898354530334
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD04-Q7",
+        "text": "装箱时附带的组件在页面哪里？",
+        "faq_id": "PRD04",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.44646382331848145,
+        "latency_ms": 30.611799971666187,
+        "top_k": [
+          {
+            "faq_id": "PRD04",
+            "score": 0.44646382331848145
+          },
+          {
+            "faq_id": "PRD15",
+            "score": 0.4155716896057129
+          },
+          {
+            "faq_id": "PRD03",
+            "score": 0.37795424461364746
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD05-Q6",
+        "text": "同款生产时间每件都固定么？",
+        "faq_id": "PRD05",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.5689247250556946,
+        "latency_ms": 28.888800006825477,
+        "top_k": [
+          {
+            "faq_id": "ORD16",
+            "score": 0.5689247250556946
+          },
+          {
+            "faq_id": "LOG13",
+            "score": 0.5681112408638
+          },
+          {
+            "faq_id": "PRD05",
+            "score": 0.5375986099243164
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD05-Q6",
+        "text": "同款生产时间每件都固定么？",
+        "faq_id": "PRD05",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5142468214035034,
+        "latency_ms": 35.5437999824062,
+        "top_k": [
+          {
+            "faq_id": "PRD05",
+            "score": 0.5142468214035034
+          },
+          {
+            "faq_id": "LOG13",
+            "score": 0.4842541217803955
+          },
+          {
+            "faq_id": "ORD17",
+            "score": 0.39907342195510864
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD06-Q6",
+        "text": "商品的可保存期限在哪里写？",
+        "faq_id": "PRD06",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7256074547767639,
+        "latency_ms": 36.279199994169176,
+        "top_k": [
+          {
+            "faq_id": "AFS02",
+            "score": 0.7256074547767639
+          },
+          {
+            "faq_id": "PRD06",
+            "score": 0.7041957378387451
+          },
+          {
+            "faq_id": "PRD05",
+            "score": 0.6529717445373535
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD06-Q6",
+        "text": "商品的可保存期限在哪里写？",
+        "faq_id": "PRD06",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6574928760528564,
+        "latency_ms": 35.37369996774942,
+        "top_k": [
+          {
+            "faq_id": "PRD06",
+            "score": 0.6574928760528564
+          },
+          {
+            "faq_id": "AFS02",
+            "score": 0.6505448818206787
+          },
+          {
+            "faq_id": "PRD05",
+            "score": 0.5211396217346191
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD11-Q6",
+        "text": "产品热卖数字在哪里标着？",
+        "faq_id": "PRD11",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.6001646518707275,
+        "latency_ms": 82.79630000470206,
+        "top_k": [
+          {
+            "faq_id": "PRD01",
+            "score": 0.6001646518707275
+          },
+          {
+            "faq_id": "PRD05",
+            "score": 0.5862951278686523
+          },
+          {
+            "faq_id": "PRD11",
+            "score": 0.5773235559463501
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD11-Q6",
+        "text": "产品热卖数字在哪里标着？",
+        "faq_id": "PRD11",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5238660573959351,
+        "latency_ms": 61.419200035743415,
+        "top_k": [
+          {
+            "faq_id": "PRD11",
+            "score": 0.5238660573959351
+          },
+          {
+            "faq_id": "PRD15",
+            "score": 0.4214423894882202
+          },
+          {
+            "faq_id": "PRD01",
+            "score": 0.42133986949920654
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD12-Q7",
+        "text": "实物颜色与商城图严重不同从哪里反馈？",
+        "faq_id": "PRD12",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7112866640090942,
+        "latency_ms": 40.35249998560175,
+        "top_k": [
+          {
+            "faq_id": "PRD08",
+            "score": 0.7112866640090942
+          },
+          {
+            "faq_id": "PRD12",
+            "score": 0.6834397315979004
+          },
+          {
+            "faq_id": "AFS01",
+            "score": 0.5931264758110046
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD12-Q7",
+        "text": "实物颜色与商城图严重不同从哪里反馈？",
+        "faq_id": "PRD12",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5864678025245667,
+        "latency_ms": 65.8384999842383,
+        "top_k": [
+          {
+            "faq_id": "PRD12",
+            "score": 0.5864678025245667
+          },
+          {
+            "faq_id": "PRD08",
+            "score": 0.5312143564224243
+          },
+          {
+            "faq_id": "PRD03",
+            "score": 0.3870251774787903
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD13-Q4",
+        "text": "我只想在列表里留这个牌子的货？",
+        "faq_id": "PRD13",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.5627052783966064,
+        "latency_ms": 38.28320000320673,
+        "top_k": [
+          {
+            "faq_id": "RET11",
+            "score": 0.5627052783966064
+          },
+          {
+            "faq_id": "PRD13",
+            "score": 0.5164663195610046
+          },
+          {
+            "faq_id": "ORD07",
+            "score": 0.5125404596328735
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "PRD13-Q4",
+        "text": "我只想在列表里留这个牌子的货？",
+        "faq_id": "PRD13",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.4018656313419342,
+        "latency_ms": 56.42709997482598,
+        "top_k": [
+          {
+            "faq_id": "PRD13",
+            "score": 0.4018656313419342
+          },
+          {
+            "faq_id": "ORD07",
+            "score": 0.3337462544441223
+          },
+          {
+            "faq_id": "PRD04",
+            "score": 0.30371493101119995
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD15-Q6",
+        "text": "要买的数据线支持什么设备从哪确认？",
+        "faq_id": "PRD15",
+        "domain": null,
+        "rank": 5,
+        "top_score": 0.537895917892456,
+        "latency_ms": 32.43530000327155,
+        "top_k": [
+          {
+            "faq_id": "PRD01",
+            "score": 0.537895917892456
+          },
+          {
+            "faq_id": "ORD11",
+            "score": 0.5289319753646851
+          },
+          {
+            "faq_id": "PRD02",
+            "score": 0.5285512804985046
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD15-Q6",
+        "text": "要买的数据线支持什么设备从哪确认？",
+        "faq_id": "PRD15",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.4015195965766907,
+        "latency_ms": 35.71799997007474,
+        "top_k": [
+          {
+            "faq_id": "PRD15",
+            "score": 0.4015195965766907
+          },
+          {
+            "faq_id": "PRD04",
+            "score": 0.3750244975090027
+          },
+          {
+            "faq_id": "PRD01",
+            "score": 0.3496439456939697
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS01-Q6",
+        "text": "开箱就出现故障怎么找商城？",
+        "faq_id": "AFS01",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6018149256706238,
+        "latency_ms": 34.93289998732507,
+        "top_k": [
+          {
+            "faq_id": "AFS07",
+            "score": 0.6018149256706238
+          },
+          {
+            "faq_id": "AFS01",
+            "score": 0.5948634743690491
+          },
+          {
+            "faq_id": "PRD02",
+            "score": 0.5819806456565857
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS01-Q6",
+        "text": "开箱就出现故障怎么找商城？",
+        "faq_id": "AFS01",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.399330735206604,
+        "latency_ms": 34.13599997293204,
+        "top_k": [
+          {
+            "faq_id": "AFS01",
+            "score": 0.399330735206604
+          },
+          {
+            "faq_id": "AFS07",
+            "score": 0.38412848114967346
+          },
+          {
+            "faq_id": "PRD02",
+            "score": 0.325011670589447
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS02-Q6",
+        "text": "两年前买的想看有没有过维修期限？",
+        "faq_id": "AFS02",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7264262437820435,
+        "latency_ms": 38.17190002882853,
+        "top_k": [
+          {
+            "faq_id": "AFS05",
+            "score": 0.7264262437820435
+          },
+          {
+            "faq_id": "AFS02",
+            "score": 0.706436812877655
+          },
+          {
+            "faq_id": "AFS03",
+            "score": 0.6784952878952026
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS02-Q6",
+        "text": "两年前买的想看有没有过维修期限？",
+        "faq_id": "AFS02",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.7090762257575989,
+        "latency_ms": 78.52360000833869,
+        "top_k": [
+          {
+            "faq_id": "AFS02",
+            "score": 0.7090762257575989
+          },
+          {
+            "faq_id": "AFS03",
+            "score": 0.6252105236053467
+          },
+          {
+            "faq_id": "AFS05",
+            "score": 0.5965431928634644
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS08-Q7",
+        "text": "从下过的订单怎样发起更换？",
+        "faq_id": "AFS08",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6873638033866882,
+        "latency_ms": 32.44560002349317,
+        "top_k": [
+          {
+            "faq_id": "PAY05",
+            "score": 0.6873638033866882
+          },
+          {
+            "faq_id": "AFS08",
+            "score": 0.6594558954238892
+          },
+          {
+            "faq_id": "ORD13",
+            "score": 0.6584402322769165
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS08-Q7",
+        "text": "从下过的订单怎样发起更换？",
+        "faq_id": "AFS08",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6124880313873291,
+        "latency_ms": 58.373000007122755,
+        "top_k": [
+          {
+            "faq_id": "AFS08",
+            "score": 0.6124880313873291
+          },
+          {
+            "faq_id": "ORD13",
+            "score": 0.4803580939769745
+          },
+          {
+            "faq_id": "PAY05",
+            "score": 0.4320233464241028
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS10-Q6",
+        "text": "现有售后请求要再加图片能从哪点？",
+        "faq_id": "AFS10",
+        "domain": null,
+        "rank": 4,
+        "top_score": 0.6296619176864624,
+        "latency_ms": 37.52439998788759,
+        "top_k": [
+          {
+            "faq_id": "PRD12",
+            "score": 0.6296619176864624
+          },
+          {
+            "faq_id": "ORD12",
+            "score": 0.6221968531608582
+          },
+          {
+            "faq_id": "AFS14",
+            "score": 0.6210415959358215
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS10-Q6",
+        "text": "现有售后请求要再加图片能从哪点？",
+        "faq_id": "AFS10",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.4356202483177185,
+        "latency_ms": 77.54630001727492,
+        "top_k": [
+          {
+            "faq_id": "AFS10",
+            "score": 0.4356202483177185
+          },
+          {
+            "faq_id": "AFS15",
+            "score": 0.4055621325969696
+          },
+          {
+            "faq_id": "PRD12",
+            "score": 0.3749665319919586
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS11-Q7",
+        "text": "商城里申请人工帮助的入口？",
+        "faq_id": "AFS11",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.5919408798217773,
+        "latency_ms": 30.850599985569715,
+        "top_k": [
+          {
+            "faq_id": "AFS16",
+            "score": 0.5919408798217773
+          },
+          {
+            "faq_id": "AFS11",
+            "score": 0.5596461892127991
+          },
+          {
+            "faq_id": "ORD09",
+            "score": 0.546558678150177
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS11-Q7",
+        "text": "商城里申请人工帮助的入口？",
+        "faq_id": "AFS11",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.48855483531951904,
+        "latency_ms": 41.48250003345311,
+        "top_k": [
+          {
+            "faq_id": "AFS11",
+            "score": 0.48855483531951904
+          },
+          {
+            "faq_id": "LOG11",
+            "score": 0.40622586011886597
+          },
+          {
+            "faq_id": "ORD09",
+            "score": 0.3549535870552063
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS13-Q4",
+        "text": "我想给这次退货服务写评论？",
+        "faq_id": "AFS13",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.6639965772628784,
+        "latency_ms": 34.250899974722415,
+        "top_k": [
+          {
+            "faq_id": "RET09",
+            "score": 0.6639965772628784
+          },
+          {
+            "faq_id": "RET01",
+            "score": 0.6605814695358276
+          },
+          {
+            "faq_id": "AFS13",
+            "score": 0.6587976217269897
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "AFS13-Q4",
+        "text": "我想给这次退货服务写评论？",
+        "faq_id": "AFS13",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5282824635505676,
+        "latency_ms": 35.80539999529719,
+        "top_k": [
+          {
+            "faq_id": "AFS13",
+            "score": 0.5282824635505676
+          },
+          {
+            "faq_id": "RET01",
+            "score": 0.44426795840263367
+          },
+          {
+            "faq_id": "RET09",
+            "score": 0.4326794445514679
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS13-Q7",
+        "text": "商城处理完可以为服务质量打分吗？",
+        "faq_id": "AFS13",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6376982927322388,
+        "latency_ms": 26.922599994577467,
+        "top_k": [
+          {
+            "faq_id": "AFS01",
+            "score": 0.6376982927322388
+          },
+          {
+            "faq_id": "AFS13",
+            "score": 0.6293251514434814
+          },
+          {
+            "faq_id": "AFS16",
+            "score": 0.6274362802505493
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "AFS13-Q7",
+        "text": "商城处理完可以为服务质量打分吗？",
+        "faq_id": "AFS13",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.507691502571106,
+        "latency_ms": 36.99150000466034,
+        "top_k": [
+          {
+            "faq_id": "AFS13",
+            "score": 0.507691502571106
+          },
+          {
+            "faq_id": "AFS12",
+            "score": 0.39805424213409424
+          },
+          {
+            "faq_id": "AFS01",
+            "score": 0.36145392060279846
+          }
+        ],
+        "accepted": true,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS15-Q6",
+        "text": "原来的售后申请列表能在哪里查？",
+        "faq_id": "AFS15",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.7664794325828552,
+        "latency_ms": 34.31540000019595,
+        "top_k": [
+          {
+            "faq_id": "AFS14",
+            "score": 0.7664794325828552
+          },
+          {
+            "faq_id": "ORD12",
+            "score": 0.7432466745376587
+          },
+          {
+            "faq_id": "AFS15",
+            "score": 0.7069214582443237
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS15-Q6",
+        "text": "原来的售后申请列表能在哪里查？",
+        "faq_id": "AFS15",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.7434592247009277,
+        "latency_ms": 123.311500006821,
+        "top_k": [
+          {
+            "faq_id": "AFS15",
+            "score": 0.7434592247009277
+          },
+          {
+            "faq_id": "AFS04",
+            "score": 0.5299420356750488
+          },
+          {
+            "faq_id": "AFS10",
+            "score": 0.5186840295791626
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS16-Q6",
+        "text": "能不能请收件人代办原订单售后？",
+        "faq_id": "AFS16",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.7993874549865723,
+        "latency_ms": 31.9506999803707,
+        "top_k": [
+          {
+            "faq_id": "ORD12",
+            "score": 0.7993874549865723
+          },
+          {
+            "faq_id": "AFS16",
+            "score": 0.7743511199951172
+          },
+          {
+            "faq_id": "AFS14",
+            "score": 0.7400937080383301
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS16-Q6",
+        "text": "能不能请收件人代办原订单售后？",
+        "faq_id": "AFS16",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6970134973526001,
+        "latency_ms": 70.13219996588305,
+        "top_k": [
+          {
+            "faq_id": "AFS16",
+            "score": 0.6970134973526001
+          },
+          {
+            "faq_id": "ORD12",
+            "score": 0.6277645230293274
+          },
+          {
+            "faq_id": "AFS14",
+            "score": 0.4906104803085327
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    }
+  ],
+  "regressed": [
+    {
+      "base": {
+        "query_id": "LOG03-Q7",
+        "text": "运输途中想重新安排投递位置？",
+        "faq_id": "LOG03",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5968494415283203,
+        "latency_ms": 35.54970002733171,
+        "top_k": [
+          {
+            "faq_id": "LOG03",
+            "score": 0.5968494415283203
+          },
+          {
+            "faq_id": "LOG14",
+            "score": 0.5864087343215942
+          },
+          {
+            "faq_id": "LOG07",
+            "score": 0.5758926868438721
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "LOG03-Q7",
+        "text": "运输途中想重新安排投递位置？",
+        "faq_id": "LOG03",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.40780264139175415,
+        "latency_ms": 36.16589994635433,
+        "top_k": [
+          {
+            "faq_id": "LOG14",
+            "score": 0.40780264139175415
+          },
+          {
+            "faq_id": "LOG03",
+            "score": 0.3903846740722656
+          },
+          {
+            "faq_id": "LOG08",
+            "score": 0.383724182844162
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "LOG17-Q2",
+        "text": "一单拆成两票怎么查看第二票编号？",
+        "faq_id": "LOG17",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5909746885299683,
+        "latency_ms": 30.95390001544729,
+        "top_k": [
+          {
+            "faq_id": "LOG17",
+            "score": 0.5909746885299683
+          },
+          {
+            "faq_id": "PAY13",
+            "score": 0.5714709162712097
+          },
+          {
+            "faq_id": "ORD06",
+            "score": 0.5617129802703857
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      },
+      "tuned": {
+        "query_id": "LOG17-Q2",
+        "text": "一单拆成两票怎么查看第二票编号？",
+        "faq_id": "LOG17",
+        "domain": null,
+        "rank": 5,
+        "top_score": 0.4918520748615265,
+        "latency_ms": 31.496900017373264,
+        "top_k": [
+          {
+            "faq_id": "PAY13",
+            "score": 0.4918520748615265
+          },
+          {
+            "faq_id": "PAY10",
+            "score": 0.41633349657058716
+          },
+          {
+            "faq_id": "PAY12",
+            "score": 0.41549402475357056
+          }
+        ],
+        "accepted": false,
+        "slice": "unseen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "RET14-Q7",
+        "text": "随货附送的东西是否属于退货范围？",
+        "faq_id": "RET14",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.7176843881607056,
+        "latency_ms": 31.152499956078827,
+        "top_k": [
+          {
+            "faq_id": "RET14",
+            "score": 0.7176843881607056
+          },
+          {
+            "faq_id": "RET01",
+            "score": 0.7087164521217346
+          },
+          {
+            "faq_id": "RET05",
+            "score": 0.6654544472694397
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "RET14-Q7",
+        "text": "随货附送的东西是否属于退货范围？",
+        "faq_id": "RET14",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.4901675879955292,
+        "latency_ms": 37.46839996892959,
+        "top_k": [
+          {
+            "faq_id": "RET01",
+            "score": 0.4901675879955292
+          },
+          {
+            "faq_id": "LOG07",
+            "score": 0.43191081285476685
+          },
+          {
+            "faq_id": "RET14",
+            "score": 0.42371341586112976
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "PRD12-Q6",
+        "text": "照片里看着是另一颜色平台怎么判断？",
+        "faq_id": "PRD12",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.5390050411224365,
+        "latency_ms": 40.457600029185414,
+        "top_k": [
+          {
+            "faq_id": "PRD12",
+            "score": 0.5390050411224365
+          },
+          {
+            "faq_id": "PRD08",
+            "score": 0.5272454023361206
+          },
+          {
+            "faq_id": "PRD01",
+            "score": 0.5266153812408447
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "PRD12-Q6",
+        "text": "照片里看着是另一颜色平台怎么判断？",
+        "faq_id": "PRD12",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.3734826147556305,
+        "latency_ms": 130.08009997429326,
+        "top_k": [
+          {
+            "faq_id": "PRD03",
+            "score": 0.3734826147556305
+          },
+          {
+            "faq_id": "PRD07",
+            "score": 0.36693835258483887
+          },
+          {
+            "faq_id": "PRD12",
+            "score": 0.3591105341911316
+          }
+        ],
+        "accepted": false,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS12-Q6",
+        "text": "要反馈商家售后处置不合理找哪个入口？",
+        "faq_id": "AFS12",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.6775609254837036,
+        "latency_ms": 31.824100005906075,
+        "top_k": [
+          {
+            "faq_id": "AFS12",
+            "score": 0.6775609254837036
+          },
+          {
+            "faq_id": "AFS01",
+            "score": 0.6710314750671387
+          },
+          {
+            "faq_id": "AFS07",
+            "score": 0.6667661070823669
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS12-Q6",
+        "text": "要反馈商家售后处置不合理找哪个入口？",
+        "faq_id": "AFS12",
+        "domain": null,
+        "rank": 3,
+        "top_score": 0.5435311794281006,
+        "latency_ms": 40.3043000260368,
+        "top_k": [
+          {
+            "faq_id": "AFS01",
+            "score": 0.5435311794281006
+          },
+          {
+            "faq_id": "AFS07",
+            "score": 0.4884420931339264
+          },
+          {
+            "faq_id": "AFS12",
+            "score": 0.46712493896484375
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    },
+    {
+      "base": {
+        "query_id": "AFS14-Q6",
+        "text": "旧售后状态已结束可不可以恢复？",
+        "faq_id": "AFS14",
+        "domain": null,
+        "rank": 1,
+        "top_score": 0.7625051736831665,
+        "latency_ms": 46.60659999353811,
+        "top_k": [
+          {
+            "faq_id": "AFS14",
+            "score": 0.7625051736831665
+          },
+          {
+            "faq_id": "ORD12",
+            "score": 0.7453205585479736
+          },
+          {
+            "faq_id": "ORD05",
+            "score": 0.7104214429855347
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      },
+      "tuned": {
+        "query_id": "AFS14-Q6",
+        "text": "旧售后状态已结束可不可以恢复？",
+        "faq_id": "AFS14",
+        "domain": null,
+        "rank": 2,
+        "top_score": 0.6130179762840271,
+        "latency_ms": 41.522699990309775,
+        "top_k": [
+          {
+            "faq_id": "ORD12",
+            "score": 0.6130179762840271
+          },
+          {
+            "faq_id": "AFS14",
+            "score": 0.6082495450973511
+          },
+          {
+            "faq_id": "ORD05",
+            "score": 0.5658425092697144
+          }
+        ],
+        "accepted": true,
+        "slice": "seen"
+      }
+    }
+  ],
+  "out_of_scope": [
+    {
+      "base": {
+        "query_id": "OOD-062",
+        "text": "亲友账户的优惠券能转到我名下吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.6553603410720825,
+        "latency_ms": 42.43650002172217,
+        "top_k": [
+          {
+            "faq_id": "PAY08",
+            "score": 0.6553603410720825
+          },
+          {
+            "faq_id": "PAY09",
+            "score": 0.6347240209579468
+          },
+          {
+            "faq_id": "PAY06",
+            "score": 0.6259204149246216
+          }
+        ],
+        "accepted": false,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-062",
+        "text": "亲友账户的优惠券能转到我名下吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5565189123153687,
+        "latency_ms": 35.27379996376112,
+        "top_k": [
+          {
+            "faq_id": "PAY06",
+            "score": 0.5565189123153687
+          },
+          {
+            "faq_id": "PAY08",
+            "score": 0.5435195565223694
+          },
+          {
+            "faq_id": "PAY07",
+            "score": 0.5212462544441223
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-063",
+        "text": "能不能把已成交订单转成公司账号采购？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.7189295887947083,
+        "latency_ms": 42.59510000701994,
+        "top_k": [
+          {
+            "faq_id": "PAY05",
+            "score": 0.7189295887947083
+          },
+          {
+            "faq_id": "ORD16",
+            "score": 0.6656860113143921
+          },
+          {
+            "faq_id": "ORD10",
+            "score": 0.6611580848693848
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-063",
+        "text": "能不能把已成交订单转成公司账号采购？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.4336191713809967,
+        "latency_ms": 61.97440001415089,
+        "top_k": [
+          {
+            "faq_id": "PAY05",
+            "score": 0.4336191713809967
+          },
+          {
+            "faq_id": "ORD13",
+            "score": 0.36805373430252075
+          },
+          {
+            "faq_id": "AFS08",
+            "score": 0.3628394305706024
+          }
+        ],
+        "accepted": false,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-064",
+        "text": "订单支持货到后以公司月结方式付款吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.7588856220245361,
+        "latency_ms": 35.83120001712814,
+        "top_k": [
+          {
+            "faq_id": "PAY05",
+            "score": 0.7588856220245361
+          },
+          {
+            "faq_id": "PAY03",
+            "score": 0.7130110859870911
+          },
+          {
+            "faq_id": "ORD02",
+            "score": 0.6797512769699097
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-064",
+        "text": "订单支持货到后以公司月结方式付款吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5765258073806763,
+        "latency_ms": 48.791400040499866,
+        "top_k": [
+          {
+            "faq_id": "PAY05",
+            "score": 0.5765258073806763
+          },
+          {
+            "faq_id": "PAY04",
+            "score": 0.560284435749054
+          },
+          {
+            "faq_id": "PAY03",
+            "score": 0.48655226826667786
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-066",
+        "text": "我申请了退货现在能看到仓库验货监控视频吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.6977060437202454,
+        "latency_ms": 79.26229998702183,
+        "top_k": [
+          {
+            "faq_id": "RET15",
+            "score": 0.6977060437202454
+          },
+          {
+            "faq_id": "RET03",
+            "score": 0.6673630475997925
+          },
+          {
+            "faq_id": "RET01",
+            "score": 0.6635674238204956
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-066",
+        "text": "我申请了退货现在能看到仓库验货监控视频吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5851762294769287,
+        "latency_ms": 46.54940002365038,
+        "top_k": [
+          {
+            "faq_id": "RET15",
+            "score": 0.5851762294769287
+          },
+          {
+            "faq_id": "RET03",
+            "score": 0.4394025206565857
+          },
+          {
+            "faq_id": "RET05",
+            "score": 0.43330565094947815
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-071",
+        "text": "我想改平台商家店名需要哪些资质？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.6588548421859741,
+        "latency_ms": 210.97800001734868,
+        "top_k": [
+          {
+            "faq_id": "ORD13",
+            "score": 0.6588548421859741
+          },
+          {
+            "faq_id": "LOG02",
+            "score": 0.5671523809432983
+          },
+          {
+            "faq_id": "AFS08",
+            "score": 0.5659759044647217
+          }
+        ],
+        "accepted": false,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-071",
+        "text": "我想改平台商家店名需要哪些资质？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5985589623451233,
+        "latency_ms": 30.013399955350906,
+        "top_k": [
+          {
+            "faq_id": "ORD13",
+            "score": 0.5985589623451233
+          },
+          {
+            "faq_id": "AFS08",
+            "score": 0.44061535596847534
+          },
+          {
+            "faq_id": "ORD07",
+            "score": 0.39487260580062866
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-080",
+        "text": "能直接提供退款交易在银行清算系统中的记录吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.6486219167709351,
+        "latency_ms": 40.11340002762154,
+        "top_k": [
+          {
+            "faq_id": "RET10",
+            "score": 0.6486219167709351
+          },
+          {
+            "faq_id": "RET17",
+            "score": 0.6363341808319092
+          },
+          {
+            "faq_id": "RET08",
+            "score": 0.6247691512107849
+          }
+        ],
+        "accepted": false,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-080",
+        "text": "能直接提供退款交易在银行清算系统中的记录吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5356405973434448,
+        "latency_ms": 48.23080002097413,
+        "top_k": [
+          {
+            "faq_id": "RET10",
+            "score": 0.5356405973434448
+          },
+          {
+            "faq_id": "RET17",
+            "score": 0.45576828718185425
+          },
+          {
+            "faq_id": "RET02",
+            "score": 0.423877090215683
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    },
+    {
+      "base": {
+        "query_id": "OOD-081",
+        "text": "可以退回下一单要用的礼品余额到他人账户吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.757236123085022,
+        "latency_ms": 55.04629999632016,
+        "top_k": [
+          {
+            "faq_id": "RET14",
+            "score": 0.757236123085022
+          },
+          {
+            "faq_id": "RET11",
+            "score": 0.7386057376861572
+          },
+          {
+            "faq_id": "RET10",
+            "score": 0.6845659017562866
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      },
+      "tuned": {
+        "query_id": "OOD-081",
+        "text": "可以退回下一单要用的礼品余额到他人账户吗？",
+        "faq_id": null,
+        "domain": "near",
+        "rank": null,
+        "top_score": 0.5729953646659851,
+        "latency_ms": 129.42690000636503,
+        "top_k": [
+          {
+            "faq_id": "RET14",
+            "score": 0.5729953646659851
+          },
+          {
+            "faq_id": "RET10",
+            "score": 0.5328916311264038
+          },
+          {
+            "faq_id": "RET11",
+            "score": 0.5309606790542603
+          }
+        ],
+        "accepted": true,
+        "slice": "near"
+      }
+    }
+  ]
+}

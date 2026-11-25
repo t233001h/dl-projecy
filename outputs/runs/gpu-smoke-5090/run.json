@@ -1,0 +1,26 @@
+{
+  "model": "BAAI/bge-small-zh-v1.5",
+  "revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "max_length": 128,
+  "seed": 42,
+  "batch_size": 4,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "epochs": 1,
+  "patience": 2,
+  "total_steps": 4,
+  "smoke_steps": 4,
+  "python": "3.12.16",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5090",
+  "device_memory_bytes": 33668857856,
+  "initial_model": "740dba841b3287a8d917d8ee32752ee2dc2ee6742a0fbae987594c39f3d65fe4",
+  "packages": {
+    "sentence-transformers": "5.1.2",
+    "transformers": "4.55.4",
+    "numpy": "2.2.6"
+  },
+  "faq_hash": "96912c8e005e09b2c88cb80813a8cf8583a7ef9ba9d87c5da8024decab34c7d6",
+  "query_hash": "7c3582b7f341c05929039db974e24ec4eb69ab500c93c1917b0bc9f2e468cd8d"
+}

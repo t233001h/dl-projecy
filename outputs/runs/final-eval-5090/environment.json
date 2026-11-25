@@ -1,0 +1,29 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "torch_threads": 2,
+  "python": "3.12.13",
+  "models": {
+    "BGE": "outputs/base_model",
+    "BGE-tuned": "outputs/runs/gpu-train-5090/best_model"
+  },
+  "encoding": {
+    "model": "BAAI/bge-small-zh-v1.5",
+    "revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "max_length": 128,
+    "seed": 42,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "epochs": 8,
+    "patience": 2
+  },
+  "packages": {
+    "torch": "2.7.1+cpu",
+    "numpy": "2.2.6",
+    "sentence-transformers": "5.1.2",
+    "transformers": "4.55.4",
+    "scikit-learn": "1.7.2",
+    "rank-bm25": "0.2.2"
+  }
+}

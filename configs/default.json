@@ -1,0 +1,11 @@
+{
+  "model": "BAAI/bge-small-zh-v1.5",
+  "revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "max_length": 128,
+  "seed": 42,
+  "batch_size": 16,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "epochs": 8,
+  "patience": 2
+}

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+
+# Keep model weights, caches and generated archives outside Git.
+outputs/*
+!outputs/runs/
+outputs/runs/*
+
+# Preserve the remote training records without the model directories.
+!outputs/runs/gpu-smoke-5090/
+!outputs/runs/gpu-train-5090/
+outputs/runs/gpu-*-5090/*
+!outputs/runs/gpu-*-5090/run.json
+!outputs/runs/gpu-*-5090/best_epoch.json
+!outputs/runs/gpu-*-5090/training.jsonl
+
+# Preserve the completed four-method comparison.
+!outputs/runs/final-eval-5090/
+outputs/runs/final-eval-5090/*
+!outputs/runs/final-eval-5090/*.json
+!outputs/runs/final-eval-5090/*.csv
+!outputs/runs/final-eval-5090/*.png
